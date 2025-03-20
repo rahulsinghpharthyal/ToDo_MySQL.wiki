@@ -21,7 +21,7 @@ Follow these steps to set up the project locally:
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/your-username/todo-app.git
+    git clone https://github.com/rahulsinghpharthyal/ToDo_MySQL.git
     ```
 
 2. Navigate to the project folder:
@@ -31,7 +31,7 @@ Follow these steps to set up the project locally:
 
 3. Install the required dependencies:
     ```bash
-    npm install
+    npm install or yarn add
     ```
 
 4. Set up your `.env` file to include database configuration:
@@ -44,7 +44,7 @@ Follow these steps to set up the project locally:
 
 5. Start the server:
     ```bash
-    npm start
+    npm start or yarn run dev 
     ```
 
 The server should be running at `http://localhost:8000`.
@@ -54,7 +54,7 @@ The server should be running at `http://localhost:8000`.
 ## API Endpoints
 
 ### 1. Create Todo
-- **URL**: `/create-todo`
+- **URL**: `/api/v1/todos/create-todo`
 - **Method**: `POST`
 - **Request Body**:
   ```json
@@ -64,3 +64,25 @@ The server should be running at `http://localhost:8000`.
     "status": "Pending" // Optional, default is "Pending"
   }
 
+### 2. Get Todos
+- **URL**: `/api/v1/todos/all-todos`
+- **Method**: `GET`
+
+### 3. Update Todo
+- **URL**: `/api/v1/todos/update-todo/:id`
+- **Method**: `PUT`
+- **Request Body**:
+  ```json
+  {
+    "title": "My new updated task",
+    "description": "Description of the updated task",
+    "status": "Completed"
+  }
+- **Request params**:
+{id: 3}
+
+### 4. Delete Todo
+- **URL**: `/api/v1/todos/delete-todo/:id`
+- **Method**: `DELETE`
+- **Request params**:
+{id: 3}
