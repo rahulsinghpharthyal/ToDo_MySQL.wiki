@@ -47,7 +47,8 @@ Follow these steps to set up the project locally:
     npm start or yarn run dev 
     ```
 
-The server should be running at `http://localhost:8000`.
+The server should be running at `http://localhost:8000` in local.
+The server should be running at `https://todo-mysql-f5m6.onrender.com` in local.
 
 ---
 
