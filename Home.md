@@ -48,7 +48,7 @@ Follow these steps to set up the project locally:
     ```
 
 The server should be running at `http://localhost:8000` in local.
-The server should be running at `https://todo-mysql-f5m6.onrender.com` in local.
+The server should be running at hosted URL `https://todo-mysql-f5m6.onrender.com` in render.
 
 ---
 
